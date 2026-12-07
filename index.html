@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جامعتيDz | منصة إعداد البحوث الجامعية</title>
+<meta name="description" content="جامعتيDz منصة جزائرية تساعد الطلبة على إعداد البحوث الجامعية: غلاف وخطة ومحتوى ومراجع موثقة بأسلوب APA أو شيكاغو، مع تحميل PDF وWord.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0a0908">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:title" content="جامعتيDz | منصة إعداد البحوث الجامعية">
+<meta property="og:description" content="أدخل بيانات جامعتك وعنوان بحثك، ونجلب لك مصادر حقيقية ونوثقها بأسلوب APA أو شيكاغو.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0a0908;--panel:#15130f;--line:#3a3223;--gold:#d4af6a;--gold2:#f0d9a0;--text:#efe8d8;--mute:#a89f8b;--ink:#1b1710;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{--bg:#faf6ec;--panel:#fffdf7;--line:#dccfae;--gold:#8a6a1f;--gold2:#6b4f10;--text:#1b1710;--mute:#6b604a;color-scheme:light}}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+h1,h2,h3,.logo{font-family:Amiri,"Traditional Arabic",serif;font-weight:700;margin:0}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:10px}
+.logo{font-size:26px;color:var(--gold)}.logo small{font:500 13px "IBM Plex Sans Arabic",sans-serif;color:var(--mute)}
+.bal{display:flex;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:14px;white-space:nowrap}
+.chip b{color:var(--gold)}
+button,.btn{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--gold);background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b1710;padding:9px 18px;font-weight:600}
+button.ghost{background:none;color:var(--gold)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(34px,8vw,60px);line-height:1.3;max-width:15em}
+.hero p{color:var(--mute);max-width:34em;margin:16px 0 26px}
+section{padding:36px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:30px;margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 22px}
+.grid{display:grid;gap:22px;grid-template-columns:1fr}
+@media(min-width:820px){.grid{grid-template-columns:1fr 1fr;align-items:start}}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+input,select,textarea{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 11px;width:100%}
+.seg{display:flex;gap:6px}.seg label{flex:1;position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;border:1px solid var(--line);border-radius:8px;padding:7px 4px;color:var(--text);cursor:pointer}
+.seg input:checked+span{border-color:var(--gold);color:var(--gold);background:rgba(212,175,106,.1)}
+.seg input:focus-visible+span{outline:2px solid var(--gold2)}
+.svc{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--text);font-size:15px}
+.svc input{width:auto}.svc span:first-child{display:flex;gap:8px;align-items:center}
+.svc em{font-style:normal;color:var(--gold)}
+.pack{border-color:var(--gold);background:rgba(212,175,106,.08)}
+.total{display:flex;justify-content:space-between;font-size:18px;padding:6px 2px}.total b{color:var(--gold);font-size:22px}
+.err{color:#e5836b;min-height:1.5em;font-size:14px;margin:0}
+/* cover paper */
+.paper{background:#f7f1e1;color:#1b1710;border:1px solid #c9b27a;outline:1px solid #c9b27a;outline-offset:-9px;padding:30px 24px;text-align:center;line-height:1.7;font-size:13px;aspect-ratio:3/4.1;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.paper .t{font:700 22px/1.5 Amiri,serif;color:#6b4f10;padding:14px 8px;border-block:1px solid #c9b27a;word-break:break-word}
+.paper .row{display:flex;justify-content:space-between;gap:10px;text-align:start;font-size:13px}
+.paper .row div{flex:1}.paper b{display:block;font-size:12px;color:#6b4f10}
+.paper .ph{opacity:.4}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.res{border:1px solid var(--gold);border-radius:10px;padding:14px;margin-top:14px;background:rgba(212,175,106,.07);display:none}
+.res ul{margin:8px 0 0;padding-inline-start:20px}
+table{width:100%;border-collapse:collapse}td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:start}td:last-child,th:last-child{text-align:end;color:var(--gold);white-space:nowrap}
+.steps{display:grid;gap:14px;grid-template-columns:1fr;counter-reset:s;padding:0;list-style:none}
+@media(min-width:720px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{counter-increment:s;border-inline-start:2px solid var(--gold);padding-inline-start:12px}
+.steps li::before{content:counter(s);font:700 26px Amiri,serif;color:var(--gold);display:block;line-height:1.2}
+.out{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin-top:8px;font-size:15px;direction:ltr;text-align:left;word-break:break-word;min-height:3em}
+.out small{display:block;color:var(--mute);direction:rtl;text-align:right}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;padding:18px;z-index:9}
+.modal.on{display:flex}.box{background:var(--panel);border:1px solid var(--gold);border-radius:12px;padding:20px;max-width:400px;width:100%;display:grid;gap:12px}
+.box code{direction:ltr;display:inline-block;color:var(--gold)}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+.opt{display:grid;gap:8px;grid-template-columns:repeat(3,1fr)}
+.opt label{position:relative;color:var(--text)}.opt input{position:absolute;opacity:0}
+.opt span{display:block;text-align:center;border:1px solid var(--line);border-radius:10px;padding:10px 4px;cursor:pointer;font-size:14px;line-height:1.5}
+.opt small{display:block;color:var(--gold);font-size:13px}
+.opt input:checked+span{border-color:var(--gold);background:rgba(212,175,106,.1)}
+.opt input:focus-visible+span{outline:2px solid var(--gold2)}
+.h{margin-top:6px;color:var(--text);font-size:15px}.hint{font-size:13px;color:var(--mute);margin:0}
+#s2{gap:12px}.sl{border:1px solid var(--line);border-radius:99px;padding:10px 16px;text-align:center;background:var(--panel);color:var(--text)}
+.sl input{padding:0;border:0;background:none;accent-color:#d4af6a;direction:ltr}.sl.ok{border-color:var(--gold);color:var(--gold)}
+.cost{border:1px solid var(--gold);border-radius:10px;padding:12px 14px;color:var(--text)}.cost b{color:var(--gold)}
+.nav{display:flex;gap:10px}.nav button{flex:1}
+.paper.fr-botanical{border:3px double #6b8456;outline:1px solid #6b8456}.paper.fr-botanical .t{color:#4d6a3a;border-color:#6b8456}
+.paper.fr-geo{border:7px solid transparent;border-image:repeating-linear-gradient(45deg,#6b4f10 0 5px,#f7f1e1 5px 10px) 7;outline:none}
+.paper.fr-royal{border:5px double #9a7418;outline:2px solid #9a7418;outline-offset:-14px;background:#f8efd5}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="logo">جامعتي<span style="color:var(--gold2)">Dz</span></div>
+ <div class="bal"><span class="chip">الرصيد <b id="bal">0</b> دج</span><button id="topBtn" class="ghost" type="button">شحن</button></div>
+</div></header>
+
+<main>
+<div class="wrap hero">
+ <h1>بحثك الجامعي، من الغلاف إلى المراجع.</h1>
+ <p>أدخل بيانات جامعتك وعنوان بحثك، فيظهر الغلاف أمامك مباشرة. اختر نوع البحث وإطار الورقة وأسلوب التهميش، وادفع من رصيدك.</p>
+ <a class="btn" href="#start" style="text-decoration:none;display:inline-block">ابدأ بحثك</a>
+</div>
+
+<section id="start"><div class="wrap">
+ <h2>أعدّ بحثك</h2>
+ <p class="sub">يُحدَّث الغلاف أثناء الكتابة. رصيدك الأول 100 دج هدية.</p>
+ <div class="grid">
+  <form id="f" autocomplete="off">
+   <div class="seg" role="radiogroup" aria-label="لغة البحث">
+    <label><input type="radio" name="lang" value="ar" checked><span>العربية</span></label>
+    <label><input type="radio" name="lang" value="fr"><span>Français</span></label>
+    <label><input type="radio" name="lang" value="en"><span>English</span></label>
+   </div>
+   <label>الجامعة<input name="uni" list="unis" placeholder="اختر أو اكتب اسم الجامعة"></label>
+   <datalist id="unis"><option value="جامعة أدرار (أحمد دراية)"><option value="جامعة الشلف (حسيبة بن بوعلي)"><option value="جامعة الأغواط (عمار ثليجي)"><option value="جامعة أم البواقي (العربي بن مهيدي)"><option value="جامعة باتنة 1 (الحاج لخضر)"><option value="جامعة باتنة 2 (مصطفى بن بولعيد)"><option value="جامعة بجاية (عبد الرحمان ميرة)"><option value="جامعة بسكرة (محمد خيضر)"><option value="جامعة بشار (طاهري محمد)"><option value="جامعة البليدة 1 (سعد دحلب)"><option value="جامعة البليدة 2 (علي لونيسي)"><option value="جامعة البويرة (أكلي محند أولحاج)"><option value="المركز الجامعي لتامنغست (أمين العقال الحاج موسى أق أخموك)"><option value="جامعة تبسة (العربي التبسي)"><option value="جامعة تلمسان (أبو بكر بلقايد)"><option value="جامعة تيارت (ابن خلدون)"><option value="جامعة تيزي وزو (مولود معمري)"><option value="جامعة الجزائر 1 (بن يوسف بن خدة)"><option value="جامعة الجزائر 2 (أبو القاسم سعد الله)"><option value="جامعة الجزائر 3 (إبراهيم سلطان شيبوط)"><option value="جامعة العلوم والتكنولوجيا هواري بومدين (USTHB)"><option value="جامعة التكوين المتواصل"><option value="جامعة الجلفة (زيان عاشور)"><option value="جامعة جيجل (محمد الصديق بن يحيى)"><option value="جامعة سطيف 1 (فرحات عباس)"><option value="جامعة سطيف 2 (محمد لمين دباغين)"><option value="جامعة سعيدة (مولاي الطاهر)"><option value="جامعة سكيكدة (20 أوت 1955)"><option value="جامعة سيدي بلعباس (جيلالي ليابس)"><option value="جامعة عنابة (باجي مختار)"><option value="جامعة قالمة (8 ماي 1945)"><option value="جامعة قسنطينة 1 (الإخوة منتوري)"><option value="جامعة قسنطينة 2 (عبد الحميد مهري)"><option value="جامعة قسنطينة 3 (صالح بوبنيدر)"><option value="جامعة الأمير عبد القادر للعلوم الإسلامية - قسنطينة"><option value="جامعة المدية (يحيى فارس)"><option value="جامعة مستغانم (عبد الحميد بن باديس)"><option value="جامعة المسيلة (محمد بوضياف)"><option value="جامعة معسكر (مصطفى اسطمبولي)"><option value="جامعة ورقلة (قاصدي مرباح)"><option value="جامعة وهران 1 (أحمد بن بلة)"><option value="جامعة وهران 2 (محمد بن أحمد)"><option value="جامعة وهران للعلوم والتكنولوجيا (محمد بوضياف USTO)"><option value="جامعة البيض"><option value="المركز الجامعي لإليزي"><option value="جامعة برج بوعريريج (محمد البشير الإبراهيمي)"><option value="جامعة بومرداس (أمحمد بوقرة)"><option value="جامعة الطارف (الشاذلي بن جديد)"><option value="المركز الجامعي لتندوف (علي كافي)"><option value="المركز الجامعي لتيسمسيلت (أحمد بن يحيى الونشريسي)"><option value="جامعة الوادي (الشهيد حمة لخضر)"><option value="جامعة خنشلة (عباس لغرور)"><option value="جامعة سوق أهراس (محمد الشريف مساعدية)"><option value="المركز الجامعي لتيبازة (عبد الله مرسلي)"><option value="المركز الجامعي لميلة (عبد الحفيظ بوالصوف)"><option value="جامعة عين الدفلى (الجيلالي بونعامة)"><option value="المركز الجامعي للنعامة (صالحي أحمد)"><option value="جامعة عين تموشنت (بلحاج بوشعيب)"><option value="جامعة غرداية"><option value="جامعة غليزان (أحمد زبانة)"><option value="المدرسة الوطنية المتعددة التقنيات - الجزائر"><option value="المدرسة الوطنية العليا للإعلام الآلي (ESI) - الجزائر"><option value="المدرسة الوطنية العليا للذكاء الاصطناعي - الجزائر"><option value="المدرسة الوطنية للإدارة - الجزائر"><option value="المدرسة العليا للتجارة - القليعة"><option value="المدرسة العليا للأساتذة - بوزريعة"><option value="المدرسة الوطنية العليا للأشغال العمومية - الجزائر"><option value="المدرسة الوطنية العليا للري - البليدة"><option value="المدرسة الوطنية العليا للبيطرة - الجزائر"><option value="المدرسة الوطنية العليا للفلاحة - الجزائر"><option value="المدرسة العليا للقضاء - الجزائر"><option value="المدرسة العليا للإحصاء والاقتصاد التطبيقي - القليعة"><option value="المدرسة الوطنية العليا للمناجمنت - القليعة"></datalist>
+   <label>الكلية أو القسم<input name="col" placeholder="مثال: كلية الحقوق والعلوم السياسية"></label>
+   <label>الاسم واللقب (افصل بين أعضاء البحث الجماعي بفاصلة)<input name="stu" placeholder="الاسم واللقب"></label>
+   <label>الأستاذ(ة) المشرف(ة)<input name="sup" placeholder="د. اسم الأستاذ"></label>
+   <label>المقياس أو المادة<input name="sub" placeholder="اسم المقياس"></label>
+   <label>عنوان البحث<textarea name="ttl" rows="2" placeholder="اكتب عنوان البحث بدقة"></textarea></label>
+   <button type="button" id="nx">التالي</button>
+   <p class="err" id="err" role="alert"></p>
+   <div id="s2" style="display:none">
+    <div class="h">خطة البحث</div>
+    <div class="opt"><label><input type="radio" name="plan" value="mb" checked><span>مباحث / مطالب</span></label><label><input type="radio" name="plan" value="mh"><span>محاور / فروع</span></label><label><input type="radio" name="plan" value="nm"><span>أرقام</span></label></div>
+    <p class="hint" id="plh"></p>
+    <div class="h">نوع البحث</div>
+    <div class="opt"><label><input type="radio" name="kind" value="100" checked><span>بحث موجز<small>100 دج</small></span></label><label><input type="radio" name="kind" value="200"><span>بحث مفصل<small>200 دج</small></span></label><label><input type="radio" name="kind" value="300"><span>بحث مخصص<small>300 دج</small></span></label></div>
+    <div class="h">إطار الورقة</div>
+    <div class="opt" style="grid-template-columns:repeat(4,1fr)"><label><input type="radio" name="frm" value="classic" checked><span>كلاسيكي</span></label><label><input type="radio" name="frm" value="botanical"><span>نباتي</span></label><label><input type="radio" name="frm" value="geo"><span>هندسي</span></label><label><input type="radio" name="frm" value="royal"><span>ملكي</span></label></div>
+    <div class="h">نمط التهميش</div>
+    <div class="opt" style="grid-template-columns:1fr 1fr"><label><input type="radio" name="sty" value="apa" checked><span>APA 7<small>(المؤلف، السنة)</small></span></label><label><input type="radio" name="sty" value="chi"><span>Chicago<small>أسفل الصفحة</small></span></label></div>
+    <p class="hint" id="sth"></p>
+    <label class="sl" id="sl"><span id="slt"></span><input type="range" id="rg" min="0" max="100" value="0" aria-label="اسحب للتأكيد"></label>
+    <div class="cost">تكلفة البحث: <b id="cc"></b><br>رصيدك: <b id="cb"></b></div>
+    <div class="nav"><button type="button" class="ghost" id="bk">السابق</button><button type="submit">إنشاء</button></div>
+   </div>
+  </form>
+
+  <div>
+   <div class="paper" id="cv" aria-label="معاينة الغلاف"></div>
+   <p class="note">المعاينة تتبع لغة البحث المختارة. لحفظ الغلاف كملف PDF استخدم خيار التصدير في أعلى هذه الصفحة.</p>
+   <div class="res" id="res" role="status"></div>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>الأسعار</h2><p class="sub">تُخصم من رصيدك عند الطلب. أقل شحن 100 دج.</p>
+ <table id="pt"></table>
+</div></section>
+
+<section><div class="wrap">
+ <h2>كيف تعمل المنصة</h2>
+ <ol class="steps" style="margin-top:18px">
+  <li><b>سجّل بياناتك</b><br><span class="note">الجامعة والكلية والعنوان واللغة.</span></li>
+  <li><b>اختر نوع البحث</b><br><span class="note">موجز أو مفصل أو مخصص.</span></li>
+  <li><b>نضيف المصادر</b><br><span class="note">نجلب مراجع حقيقية ونوثقها لك.</span></li>
+  <li><b>استلم المحتوى</b><br><span class="note">مع تهميش APA أو شيكاغو.</span></li>
+ </ol>
+</div></section>
+
+<section><div class="wrap"><h2>المراجع علينا</h2><p class="sub">لا تبحث عن مصادر ولا تكتب مراجع. نجلب لك مصادر حقيقية ونوثقها بالأسلوب الذي اخترته (APA أو شيكاغو)، وتظهر في قائمة المراجع آخر بحثك.</p></div></section>
+</main>
+
+<footer><div class="wrap">جامعتيDz · منصة لمساعدة الطلبة على تنظيم أعمالهم الأكاديمية. المحتوى المُولَّد مسودة تُراجَع وتُوثَّق مصادرها قبل التسليم.
+ <br><button id="rst" class="ghost" type="button" style="margin-top:10px;font-size:13px;padding:4px 10px">إعادة ضبط النسخة التجريبية</button></div></footer>
+
+<div class="modal" id="m"><div class="box" role="dialog" aria-label="شحن الرصيد">
+ <h3>شحن الرصيد</h3>
+ <label>المبلغ (100 دج على الأقل)<input id="amt" type="number" min="100" step="50" value="200"></label>
+ <div>حوّل المبلغ عبر بريدي موب إلى الحساب <code>[RIP]</code> ثم أرسل الوصل ليُضاف الرصيد.</div>
+ <p class="err" id="merr"></p>
+ <button id="sim" type="button">محاكاة الشحن (تجريبي)</button>
+ <button id="cls" class="ghost" type="button">إغلاق</button>
+</div></div>
+
+<script>
+var mem={};
+function ld(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return k in mem?mem[k]:d}}
+function sv(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var bal=ld('j_bal',null);if(bal===null){bal=100;sv('j_bal',bal)}
+function showBal(){$('#bal').textContent=bal;if(f&&$('#cb'))upd()}
+var PL={mb:'مباحث / مطالب: يُستعمل غالبًا في تخصص الحقوق والشريعة والعلوم السياسية',mh:'محاور / فروع: محور أول ثم فروعه',nm:'أرقام: ترقيم عشري مثل 1 ثم 1.1 ثم 1.2'};
+var SH={apa:'APA: الإحالة داخل المتن بين قوسين (المؤلف، السنة)',chi:'Chicago: يُستدل بالمراجع أسفل الصفحة'};
+function val(n){var e=f.querySelector('input[name='+n+']:checked');return e?e.value:''}
+$('#pt').innerHTML='<tr><th>نوع البحث</th><th>السعر</th></tr><tr><td>بحث موجز</td><td>100 دج</td></tr><tr><td>بحث مفصل</td><td>200 دج</td></tr><tr><td>بحث مخصص</td><td>300 دج</td></tr>';
+
+var L={
+ ar:{d:'rtl',r:'الجمهورية الجزائرية الديمقراطية الشعبية',m:'وزارة التعليم العالي والبحث العلمي',by:'من إعداد',sp:'تحت إشراف',sb:'المقياس',yr:'السنة الجامعية',ph:'عنوان البحث'},
+ fr:{d:'ltr',r:'République Algérienne Démocratique et Populaire',m:'Ministère de l’Enseignement Supérieur et de la Recherche Scientifique',by:'Présenté par',sp:'Sous la direction de',sb:'Module',yr:'Année universitaire',ph:'Titre de la recherche'},
+ en:{d:'ltr',r:'People’s Democratic Republic of Algeria',m:'Ministry of Higher Education and Scientific Research',by:'Prepared by',sp:'Supervised by',sb:'Course',yr:'Academic year',ph:'Research title'}
+};
+function acYear(){var n=new Date(),y=n.getFullYear();return n.getMonth()>=7?y+'/'+(y+1):(y-1)+'/'+y}
+var f=$('#f');
+function cover(){
+ var d=new FormData(f),l=L[d.get('lang')];
+ function v(k,p){var x=(d.get(k)||'').trim();return x?esc(x):'<span class="ph">'+p+'</span>'}
+ var names=(d.get('stu')||'').split(/[,،\n]/).map(function(s){return s.trim()}).filter(Boolean);
+ var st=names.length?names.map(esc).join('<br>'):'<span class="ph">…</span>';
+ var c=$('#cv');c.dir=l.d;c.className='paper fr-'+(d.get('frm')||'classic');
+ c.innerHTML='<div>'+l.r+'<br>'+l.m+'<br><b style="font-size:15px;margin-top:6px">'+v('uni','…')+'</b>'+v('col','')+'</div>'+
+ '<div class="t">'+v('ttl',l.ph)+'</div>'+
+ '<div class="row"><div><b>'+l.by+'</b>'+st+'</div><div><b>'+l.sp+'</b>'+v('sup','…')+'</div></div>'+
+ '<div><b style="display:inline">'+l.sb+':</b> '+v('sub','…')+'<br>'+l.yr+' '+acYear()+'</div>';
+}
+var ok=false;
+function upd(){var p=+val('kind');$('#plh').textContent=PL[val('plan')];$('#sth').textContent=SH[val('sty')];$('#cc').textContent=p+' دج';$('#cb').textContent=bal+' دج';if(!ok)$('#slt').textContent='اسحب للتأكيد · '+p+' دج'}
+function lock(v){ok=v;$('#sl').className='sl'+(v?' ok':'');$('#rg').value=v?100:0;$('#slt').textContent=(v?'تم تأكيد ':'اسحب للتأكيد · ')+(+val('kind'))+' دج'}
+f.addEventListener('input',function(e){cover();if(e.target.name==='kind')lock(false);upd()});
+$('#rg').addEventListener('change',function(){lock(+this.value>=100)});
+function step(n){Array.from(f.children).forEach(function(el){if(el.id==='s2')el.style.display=n===2?'grid':'none';else if(el.id!=='err')el.style.display=n===2?'none':''});$('#err').textContent='';upd();f.scrollIntoView({behavior:'smooth',block:'start'})}
+$('#nx').onclick=function(){var d=new FormData(f);if(!(d.get('uni')||'').trim()||!(d.get('stu')||'').trim()||!(d.get('ttl')||'').trim()){$('#err').textContent='أدخل الجامعة واسم الطالب وعنوان البحث للمتابعة.';return}step(2)};
+$('#bk').onclick=function(){step(1)};
+cover();upd();
+
+f.addEventListener('submit',function(e){
+ e.preventDefault();var err=$('#err'),p=+val('kind');
+ if(!ok){err.textContent='اسحب الشريط لتأكيد التكلفة أولًا.';return}
+ if(bal<p){err.textContent='رصيدك '+bal+' دج والمطلوب '+p+' دج. اشحن '+(p-bal)+' دج على الأقل.';return}
+ err.textContent='';bal-=p;sv('j_bal',bal);
+ var d=new FormData(f),o=ld('j_orders',[]);
+ o.push({t:(d.get('ttl')||'').trim(),p:p,pl:val('plan'),s:val('sty'),fr:val('frm'),at:Date.now()});sv('j_orders',o);
+ var r=$('#res');r.style.display='block';
+ r.innerHTML='<b>تم تسجيل طلبك وخصم '+p+' دج.</b> نوع البحث: '+({100:'موجز',200:'مفصل',300:'مخصص'})[p]+'، الخطة: '+({mb:'مباحث / مطالب',mh:'محاور / فروع',nm:'أرقام'})[val('plan')]+'، التهميش: '+(val('sty')==='apa'?'APA 7':'شيكاغو')+'.<p class="note">توليد النصوص يعمل عبر خادم المنصة وClaude API، وهو غير موصول في هذه النسخة التجريبية للواجهة.</p>';
+ lock(false);showBal();r.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+
+
+var m=$('#m');
+$('#topBtn').onclick=function(){m.classList.add('on');$('#merr').textContent=''};
+$('#cls').onclick=function(){m.classList.remove('on')};
+$('#sim').onclick=function(){
+ var a=+$('#amt').value;
+ if(!(a>=100)){$('#merr').textContent='أقل مبلغ للشحن 100 دج.';return}
+ bal+=a;sv('j_bal',bal);showBal();m.classList.remove('on');
+};
+$('#rst').onclick=function(){bal=100;sv('j_bal',100);sv('j_orders',[]);showBal();$('#res').style.display='none'};
+showBal();
+</script>
+</body>
+</html>
